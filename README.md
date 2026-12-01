@@ -39,8 +39,7 @@ For a detailed introduction, full list of features and architecture overview ple
 
 O relatório do Grupo A registra as vulnerabilidades identificadas, as evidências e o andamento das correções e dos testes.
 
-- [Acessar o relatório em Word](documentacao/relatorio_juice_shop_grupo_a.docx). No GitHub, abra o link e baixe o arquivo para visualizá-lo no Word ou em outro editor compatível com DOCX.
-- [Relatório consolidado com o mapeamento para o NIST CSF 2.0](documentacao/relatorio_consolidado_juice_shop.docx).
+- [Acessar o relatório consolidado em Word](documentacao/relatorio_consolidado_juice_shop.docx). No GitHub, abra o link e baixe o arquivo para visualizá-lo no Word ou em outro editor compatível com DOCX.
 - A branch inclui correções de três falhas para a atividade; o projeto continua contendo outras vulnerabilidades intencionais e deve ser usado em ambiente controlado.
 
 ## Table of contents
