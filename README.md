@@ -40,7 +40,8 @@ For a detailed introduction, full list of features and architecture overview ple
 O relatório do Grupo A registra as vulnerabilidades identificadas, as evidências e o andamento das correções e dos testes.
 
 - [Acessar o relatório consolidado em Word](documentacao/relatorio_consolidado_juice_shop.docx). No GitHub, abra o link e baixe o arquivo para visualizá-lo no Word ou em outro editor compatível com DOCX.
-- A branch inclui correções de três falhas para a atividade; o projeto continua contendo outras vulnerabilidades intencionais e deve ser usado em ambiente controlado.
+- A branch `main` contém a versão original do Juice Shop com as falhas estudadas.
+- A branch `resolvida` contém as correções das três falhas da atividade e o relatório consolidado. O projeto continua contendo outras vulnerabilidades intencionais e deve ser usado em ambiente controlado.
 
 ## Table of contents
 
