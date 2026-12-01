@@ -35,6 +35,13 @@ applications!
 For a detailed introduction, full list of features and architecture overview please visit the official project page:
 <https://owasp-juice.shop>
 
+## Atividade prática — versões do projeto
+
+- A branch `main` contém a versão original do Juice Shop com as falhas estudadas.
+- A branch [`resolvida`](https://github.com/robertomatheuss/juice-shop-atv/tree/resolvida) contém as correções das três falhas e o [relatório consolidado em Word](https://github.com/robertomatheuss/juice-shop-atv/blob/resolvida/documentacao/relatorio_consolidado_juice_shop.docx).
+
+O projeto contém vulnerabilidades intencionais para treinamento e deve ser utilizado em ambiente controlado.
+
 ## Table of contents
 
 - [Setup](#setup)
